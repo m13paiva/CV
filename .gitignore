@@ -1,0 +1,11 @@
+# Keep raw 15MB+ source decal masters local; optimized transparent WebP/PNGs live in assets/decals/
+/left_corner_decal.png
+/right_bottom_corner.png
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~

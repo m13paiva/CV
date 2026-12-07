@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manuel Paiva de Almeida — Computational Biology, Bioinformatics &amp; Health Data Science</title>
+  <meta name="description" content="Interactive CV and research portfolio of Manuel Paiva de Almeida — Computational Biology Researcher (MSc Bioinformatics, BSc Biomedical Engineering) working across bioinformatics, machine learning, and clinical health data science.">
+  <meta name="author" content="Manuel Paiva de Almeida">
+  <link rel="canonical" href="https://m13paiva.github.io/CV/">
+
+  <!-- OpenGraph / LinkedIn & Social Preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://m13paiva.github.io/CV/">
+  <meta property="og:title" content="Manuel Paiva de Almeida — Interactive CV &amp; Research Portfolio">
+  <meta property="og:description" content="Computational Biology &amp; Bioinformatics Researcher · Health &amp; Biological Data Scientist. Omics pipelines (HULK), Neo4j GRN analytics (Rice2Net), HIV-1 ML (Scientific Reports), and MIMIC-III ICU modeling.">
+  <meta property="og:image" content="https://m13paiva.github.io/CV/assets/og-preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Manuel Paiva de Almeida — Interactive CV &amp; Research Portfolio">
+  <meta name="twitter:description" content="Computational Biology &amp; Bioinformatics Researcher · Health &amp; Biological Data Scientist.">
+  <meta name="twitter:image" content="https://m13paiva.github.io/CV/assets/og-preview.png">
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F5257'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='Inter,sans-serif' font-size='28' font-weight='700' fill='white'%3EMA%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Background Co-expression Network Corner Decals -->
+  <div class="bg-decals" aria-hidden="true">
+    <img class="decal decal-left" src="assets/decals/left_corner_decal.webp" alt="">
+    <img class="decal decal-right" src="assets/decals/right_bottom_corner.webp" alt="">
+  </div>
+
+  <!-- Sticky Glass Navigation -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#overview" class="brand">Manuel Paiva de Almeida</a>
+
+      <nav aria-label="Primary sections">
+        <ul class="nav-links">
+          <li><a href="#overview" class="active">Overview</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#publications">Publications</a></li>
+          <li><a href="#skills">Skills</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" type="button" title="Toggle light/dark theme" aria-label="Toggle light/dark theme">
+          <svg id="iconMoon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          <svg id="iconSun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2m-7.07-14.93 1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        </button>
+
+        <a class="btn btn-primary btn-sm" href="assets/cv/Manuel_Almeida_CV.pdf" download>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Download PDF CV
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="page-shell">
+
+    <!-- HERO / OVERVIEW -->
+    <section class="hero" id="overview">
+      <div class="hero-eyebrow">
+        <span class="status-dot"></span>
+        Lisbon, Portugal &nbsp;·&nbsp; Open to Bioinformatics, Health Data Science &amp; Biological Data Roles
+      </div>
+
+      <h1>Manuel Paiva de Almeida</h1>
+      <div class="hero-subtitle">
+        Computational Biology &amp; Bioinformatics Researcher &nbsp;·&nbsp; Health &amp; Biological Data Scientist
+      </div>
+
+      <div class="hero-bio">
+        <p>
+          <strong>Computational Biology Researcher</strong> with an MSc in Computational Biology &amp; Bioinformatics and a BSc in Biomedical Engineering (NOVA FCT). My work sits at the intersection of <strong>bioinformatics, machine learning, and health data science</strong>, with hands-on experience spanning high-throughput transcriptomics, viral drug-resistance genomics, and intensive care clinical EHR analysis.
+        </p>
+        <p>
+          I focus on building <strong>reproducible analytical pipelines</strong>, <strong>statistical and probabilistic models</strong>, and <strong>graph-based biological data platforms</strong> that turn complex molecular and clinical data into interpretable, decision-ready tools.
+        </p>
+      </div>
+
+      <div class="hero-contacts">
+        <button class="contact-chip" type="button" id="copyEmailBtn" data-copy="manuel.p.almeida13@gmail.com" title="Click to copy email">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          manuel.p.almeida13@gmail.com
+        </button>
+        <a class="contact-chip" href="https://github.com/m13paiva" target="_blank" rel="noopener">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.92.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11.05 11.05 0 0 1 5.78 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.24 2.75.12 3.04.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+          github.com/m13paiva ↗
+        </a>
+        <a class="contact-chip" href="https://www.linkedin.com/in/manuel-almeida-9b4bb82b8" target="_blank" rel="noopener">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg>
+          LinkedIn ↗
+        </a>
+        <a class="contact-chip" href="https://doi.org/10.1038/s41598-026-80210-z" target="_blank" rel="noopener">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
+          Scientific Reports (2026) ↗
+        </a>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="cv-section" id="education">
+      <div class="section-heading">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/></svg>
+        <h2>Education</h2>
+        <span class="section-sub">NOVA School of Science and Technology (FCT NOVA)</span>
+      </div>
+
+      <div class="stack">
+        <article class="card">
+          <div class="card-top">
+            <div>
+              <h3 class="card-title">MSc in Computational Biology and Bioinformatics</h3>
+              <div class="card-org">NOVA School of Science and Technology, NOVA University Lisbon (FCT NOVA)</div>
+            </div>
+            <div class="card-meta">
+              <span class="meta-date">2024 – 2026</span>
+              <div class="meta-loc">Final Grade: 17/20 &nbsp;·&nbsp; Thesis: 19/20</div>
+            </div>
+          </div>
+
+          <div class="tag-row">
+            <span class="domain-tag bio">Transcriptomics &amp; GRNs</span>
+            <span class="domain-tag health">Machine Learning &amp; Biostatistics</span>
+            <span class="domain-tag eng">Reproducible Workflows</span>
+          </div>
+
+          <ul class="bullet-list">
+            <li><strong>Master's Dissertation (Grade: 19/20, Oct 2026):</strong> <em>Identification of Transcriptional Regulators of Thiamine and Riboflavin Biosynthesis in Rice via Gene Regulatory Networks</em>.</li>
+          </ul>
+
+          <details class="deep-dive">
+            <summary>
+              <svg class="chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+              Dissertation Scope &amp; Supervision
+            </summary>
+            <div class="deep-dive-body">
+              <p><strong>Supervisors:</strong> Pedro M. R. Barros, PhD (ITQB NOVA); Tiago F. S. Lourenço, PhD (ITQB NOVA); Patrícia F. H. C. T. Brito, PhD (NOVA FCT).</p>
+              <p><strong>Summary:</strong> Mapped genome-wide transcriptional regulatory networks governing vitamin B1 (thiamine) and vitamin B2 (riboflavin) biosynthetic pathways in <em>Oryza sativa</em> by combining high-volume bulk RNA-seq processing (HULK), Seidr consensus network inference, EGAD functional benchmarking, and multi-database TF–promoter motif integration inside an interactive Neo4j platform (Rice2Net).</p>
+            </div>
+          </details>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <div>
+              <h3 class="card-title">BSc in Biomedical Engineering</h3>
+              <div class="card-org">NOVA School of Science and Technology, NOVA University Lisbon (FCT NOVA)</div>
+            </div>
+            <div class="card-meta">
+              <span class="meta-date">2021 – 2024</span>
+              <div class="meta-loc">Final Grade: 15/20 &nbsp;·&nbsp; Lisbon, Portugal</div>
+            </div>
+          </div>
+          <div class="tag-row">
+            <span class="domain-tag health">Biomedical Data &amp; Clinical Systems</span>
+            <span class="domain-tag health">Quantitative Physiology &amp; Signal Analysis</span>
+            <span class="domain-tag eng">Mathematical &amp; Probabilistic Modeling</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROFESSIONAL EXPERIENCE (with embedded interactive software & research visuals) -->
+    <section class="cv-section" id="experience">
+      <div class="section-heading">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
+        <h2>Professional Experience</h2>
+        <span class="section-sub">Click figure tabs to switch · Click any image to zoom</span>
+      </div>
+
+      <div class="stack">
+
+        <!-- ITQB NOVA -->
+        <article class="card">
+          <div class="card-top">
+            <div>
+              <h3 class="card-title">Computational Biology Researcher</h3>
+              <div class="card-org">ITQB NOVA — Institute of Chemical and Biological Technology António Xavier (Plant Functional Genomics Unit)</div>
+            </div>
+            <div class="card-meta">
+              <span class="meta-date">09/2025 – 12/2026</span>
+              <div class="meta-loc">Lisbon, Portugal</div>
+            </div>
+          </div>
+
+          <div class="tag-row">
+            <span class="domain-tag bio">Bulk RNA-seq</span>
+            <span class="domain-tag bio">Gene Regulatory Networks</span>
+            <span class="domain-tag eng">Docker &amp; Conda Pipelines</span>
+            <span class="domain-tag eng">Neo4j &amp; Full-Stack Visualization</span>
+          </div>
+
+          <div class="exp-split">
+            <div class="exp-details">
+              <ul class="bullet-list">
+                <li><strong>Predictive Gene Regulatory Network Modeling:</strong> Developed predictive GRN models of vitamin B1 and B2 biosynthesis in <em>Oryza sativa</em> under the FCT-funded Rice2B project, integrating high-throughput bulk RNA-seq expression matrices with transcription factor–promoter binding motif predictions (JASPAR, PlantTFDB, CIS-BP).</li>
+                <li><strong>Automated RNA-seq Pipeline — HULK</strong> <a class="inline-badge" href="https://github.com/m13paiva/HULK" target="_blank" rel="noopener">GitHub ↗</a>: Architected a containerized (Docker, Conda) Python and R/Bioconductor CLI workflow automating concurrent NCBI SRA/FASTQ ingestion, fastp/MultiQC QC, kallisto/tximport/DESeq2 normalization, Seidr consensus network inference, and EGAD AUROC/AUPR validation with iterative subsampling saturation analysis.</li>
+                <li><strong>Biological Graph Platform — Rice2Net</strong> <a class="inline-badge" href="https://m13paiva.github.io/Rice2Net/" target="_blank" rel="noopener">Live Demo ↗</a> <a class="inline-badge" href="https://github.com/m13paiva/Rice2Net" target="_blank" rel="noopener">GitHub ↗</a>: Built a full-stack Neo4j + Node.js/Express/D3.js web tool enabling topology-aware Z-score subnetwork filtering, WebAssembly Infomap community clustering, TF–promoter motif queries, and exact hypergeometric GO/KEGG/MapMan enrichment with Benjamini–Hochberg FDR control.</li>
+              </ul>
+
+              <div class="code-block">
+                <code>hulk --sra runinfo.csv --genome ref.fa --tx2gene map.tsv --go-file go.tsv --saturation</code>
+                <button class="copy-mini" type="button" data-copy="hulk --sra runinfo.csv --genome ref.fa --tx2gene map.tsv --go-file go.tsv --saturation">Copy</button>
+              </div>
+            </div>
+
+            <div class="figure-panel" data-gallery="itqb">
+              <div class="figure-tabs" role="tablist">
+                <button class="fig-tab active" type="button" data-img="assets/figures/grn_thiamine_network.webp" data-caption="Rice2Net: Thiamine biosynthesis GRN subnetwork with Infomap communities (A–F), candidate TFs, and target loci.">GRN Network</button>
+                <button class="fig-tab" type="button" data-img="assets/figures/rice2net_architecture.webp" data-caption="Rice2Net: Full-stack Neo4j property graph schema and client-side D3.js rendering architecture.">Rice2Net Schema</button>
+                <button class="fig-tab" type="button" data-img="assets/figures/grn_coexpression_regulators.webp" data-caption="Rice2B: Master transcriptional regulator vs. biosynthetic target co-expression regression profiles.">Co-expression R²</button>
+                <button class="fig-tab" type="button" data-img="assets/figures/hulk_architecture.webp" data-caption="HULK: Modular execution flow with persistent config store, concurrent SRA/FASTQ orchestrator, DESeq2 QC, Seidr, and EGAD.">HULK Pipeline</button>
+                <button class="fig-tab" type="button" data-img="assets/figures/hulk_auroc_saturation.webp" data-caption="HULK: Automated EGAD macro-averaged AUROC saturation curve across 50 RNA-seq BioProjects (GO &amp; MapMan).">AUROC Saturation</button>
+              </div>
+              <div class="figure-stage">
+                <img src="assets/figures/grn_thiamine_network.webp" alt="Thiamine biosynthesis GRN subnetwork" class="zoomable-img">
+              </div>
+              <div class="figure-caption">
+                <span class="caption-text">Rice2Net: Thiamine biosynthesis GRN subnetwork with Infomap communities (A–F), candidate TFs, and target loci.</span>
+                <button class="zoom-hint" type="button">Zoom ⤢</button>
+              </div>
+            </div>
+          </div>
+
+          <details class="deep-dive">
+            <summary>
+              <svg class="chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+              Research Context &amp; Transferable Architecture
+            </summary>
+            <div class="deep-dive-body">
+              <p><strong>Grant &amp; Lab Context:</strong> Conducted in the lab of Margarida Oliveira, PhD, under the supervision of Pedro Barros, PhD, within the FCT-funded project <em>Rice2B — Modelling vitamins B1 and B2 biosynthesis and biofortification in rice</em> (<a href="https://doi.org/10.54499/2022.02916.PTDC" target="_blank" rel="noopener">DOI: 10.54499/2022.02916.PTDC</a>).</p>
+              <p><strong>Cross-Domain Transferability:</strong> Both HULK and Rice2Net are organism-agnostic architectures—combining concurrent ETL orchestration, variance-stabilized count modeling, ensemble network inference, AUROC/AUPR functional benchmarking, and property-graph querying directly transferable to human/clinical transcriptomics and biomedical knowledge graphs.</p>
+            </div>
+          </details>
+        </article>
+
+        <!-- IHMT -->
+        <article class="card">
+          <div class="card-top">
+            <div>
+              <h3 class="card-title">Clinical &amp; Viral Genomics Machine Learning Intern</h3>
+              <div class="card-org">Institute of Hygiene and Tropical Medicine (IHMT) — Global Health and Tropical Medicine (GHTM)</div>
+            </div>
+            <div class="card-meta">
+              <span class="meta-date">01/2025 – 04/2025</span>
+              <div class="meta-loc">Lisbon, Portugal</div>
+            </div>
+          </div>
+
+          <div class="tag-row">
+            <span class="domain-tag health">Infectious Disease &amp; Clinical Surveillance</span>
+            <span class="domain-tag bio">HIV-1 Viral Genomics</span>
+            <span class="domain-tag health">Profile Hidden Markov Models</span>
+            <span class="domain-tag eng">Python CLI Packaging</span>
+          </div>
+
+          <div class="exp-split">
+            <div class="exp-details">
+              <ul class="bullet-list">
+                <li><strong>Large-Scale Viral Sequence Curation:</strong> Processed and aligned <strong>25,275 HIV-1 <em>pol</em> gene sequences</strong> (Los Alamos HIV Sequence Database; subtypes B and CRF02_AG covering Protease and Reverse Transcriptase regions, HXB2 2253–3363) using MAFFT, masking major WHO-2009 drug-resistance codons to isolate subtle background signatures of antiretroviral therapy (ART) exposure.</li>
+                <li><strong>Profile HMM Classifier &amp; CLI Tool</strong> <a class="inline-badge" href="https://github.com/m13paiva/HIV_HiddenMarkovModels_naive-treated_Prediction" target="_blank" rel="noopener">GitHub ↗</a>: Built custom Match/Insertion/Deletion Profile Hidden Markov Models with Forward-algorithm log-odds scoring in Python (NumPy, pandas, SciPy, scikit-learn), achieving <strong>71.5% precision</strong> (subtype B) and <strong>74.4% precision</strong> (CRF02_AG) across 35 validation iterations and packaging the classifier into an automated FASTA-to-CSV command-line tool.</li>
+              </ul>
+
+              <div class="code-block">
+                <code>python hiv_hmm_pred.py --classify sequences.fasta --output predictions.csv</code>
+                <button class="copy-mini" type="button" data-copy="python hiv_hmm_pred.py --classify sequences.fasta --output predictions.csv">Copy</button>
+              </div>
+            </div>
+
+            <div class="figure-panel">
+              <div class="figure-tabs">
+                <button class="fig-tab active" type="button">Profile HMM Topology &amp; Validation</button>
+              </div>
+              <div class="figure-stage" style="padding: 1rem 0.85rem;">
+                <svg viewBox="0 0 500 265" role="img" aria-label="Profile Hidden Markov Model state topology and subtype B / CRF02_AG validation precision" style="cursor: default;">
+                  <rect width="500" height="265" rx="8" fill="#F8FAFC"/>
+                  <text x="20" y="26" font-family="Inter, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">Profile HMM Architecture (HIV-1 pol · 25,275 Sequences)</text>
+
+                  <!-- Insertion States Row -->
+                  <polygon points="125,46 143,62 125,78 107,62" fill="#E9EFFA" stroke="#1B3B6F" stroke-width="1.6"/>
+                  <text x="125" y="66" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" font-weight="700" fill="#1B3B6F">I₁</text>
+                  <polygon points="235,46 253,62 235,78 217,62" fill="#E9EFFA" stroke="#1B3B6F" stroke-width="1.6"/>
+                  <text x="235" y="66" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" font-weight="700" fill="#1B3B6F">I₂</text>
+                  <polygon points="345,46 363,62 345,78 327,62" fill="#E9EFFA" stroke="#1B3B6F" stroke-width="1.6"/>
+                  <text x="345" y="66" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" font-weight="700" fill="#1B3B6F">Iₖ</text>
+
+                  <!-- Match States Row -->
+                  <circle cx="42" cy="112" r="18" fill="#EFF4F8" stroke="#475569" stroke-width="1.6"/>
+                  <text x="42" y="116" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.5" font-weight="700" fill="#334155">Start</text>
+
+                  <rect x="103" y="95" width="44" height="34" rx="6" fill="#E7F3F4" stroke="#0F5257" stroke-width="1.8"/>
+                  <text x="125" y="116" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5" font-weight="700" fill="#0F5257">M₁</text>
+
+                  <rect x="213" y="95" width="44" height="34" rx="6" fill="#E7F3F4" stroke="#0F5257" stroke-width="1.8"/>
+                  <text x="235" y="116" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5" font-weight="700" fill="#0F5257">M₂</text>
+
+                  <rect x="323" y="95" width="44" height="34" rx="6" fill="#E7F3F4" stroke="#0F5257" stroke-width="1.8"/>
+                  <text x="345" y="116" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5" font-weight="700" fill="#0F5257">Mₖ</text>
+
+                  <circle cx="448" cy="112" r="18" fill="#EFF4F8" stroke="#475569" stroke-width="1.6"/>
+                  <text x="448" y="116" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.5" font-weight="700" fill="#334155">End</text>
+
+                  <!-- Arrows -->
+                  <g stroke="#64748B" stroke-width="1.4" fill="none">
+                    <line x1="60" y1="112" x2="101" y2="112"/>
+                    <line x1="147" y1="112" x2="211" y2="112"/>
+                    <line x1="257" y1="112" x2="321" y2="112" stroke-dasharray="4 3"/>
+                    <line x1="367" y1="112" x2="428" y2="112"/>
+                    <line x1="125" y1="95" x2="125" y2="79"/>
+                    <line x1="235" y1="95" x2="235" y2="79"/>
+                    <line x1="345" y1="95" x2="345" y2="79"/>
+                  </g>
+
+                  <!-- Performance Bars -->
+                  <line x1="20" y1="154" x2="480" y2="154" stroke="#E2E8F0" stroke-width="1"/>
+                  <text x="20" y="174" font-family="Inter, sans-serif" font-size="10.5" font-weight="700" fill="#0F172A">Precision After Masking Major WHO-2009 Codons (35 Iterations)</text>
+
+                  <text x="20" y="201" font-family="Inter, sans-serif" font-size="10" font-weight="600" fill="#334155">Subtype B</text>
+                  <rect x="120" y="190" width="300" height="14" rx="4" fill="#E2E8F0"/>
+                  <rect x="120" y="190" width="214.5" height="14" rx="4" fill="#0F5257"/>
+                  <text x="430" y="201" font-family="Inter, sans-serif" font-size="10" font-weight="700" fill="#0F5257">71.5%</text>
+
+                  <text x="20" y="229" font-family="Inter, sans-serif" font-size="10" font-weight="600" fill="#334155">CRF02_AG</text>
+                  <rect x="120" y="218" width="300" height="14" rx="4" fill="#E2E8F0"/>
+                  <rect x="120" y="218" width="223.2" height="14" rx="4" fill="#1B3B6F"/>
+                  <text x="430" y="229" font-family="Inter, sans-serif" font-size="10" font-weight="700" fill="#1B3B6F">74.4%</text>
+
+                  <text x="20" y="252" font-family="Inter, sans-serif" font-size="9" fill="#64748B">Forward-algorithm log-odds scoring vs. null amino-acid model across HXB2 2253–3363.</text>
+                </svg>
+              </div>
+              <div class="figure-caption">
+                <span>Match/Insertion Profile HMM topology &amp; mean validation precision across 35 test splits.</span>
+              </div>
+            </div>
+          </div>
+
+          <details class="deep-dive">
+            <summary>
+              <svg class="chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+              Clinical Motivation &amp; Epidemiological Impact
+            </summary>
+            <div class="deep-dive-body">
+              <p><strong>Clinical Problem:</strong> Stigma-related underreporting of prior antiretroviral therapy among newly diagnosed patients can misclassify acquired drug resistance as transmitted resistance, complicating first-line regimen selection. By intentionally masking canonical WHO-2009 major resistance mutations, the Profile HMM demonstrated that background sequence evolution in <em>pol</em> still carries informative probabilistic signal of prior ART exposure—connecting closely to follow-on machine learning research on non-canonical HIV-1B integrase codons published in <em>Scientific Reports</em> (2026).</p>
+            </div>
+          </details>
+        </article>
+
+        <!-- Hospital de Santa Marta -->
+        <article class="card">
+          <div class="card-top">
+            <div>
+              <h3 class="card-title">Clinical Data Science Intern</h3>
+              <div class="card-org">Pediatric Cardiology Service, Hospital de Santa Marta</div>
+            </div>
+            <div class="card-meta">
+              <span class="meta-date">01/2024 – 02/2024</span>
+              <div class="meta-loc">Lisbon, Portugal (Remote)</div>
+            </div>
+          </div>
+
+          <div class="tag-row">
+            <span class="domain-tag health">MIMIC-III ICU EHR</span>
+            <span class="domain-tag health">Bayesian Networks</span>
+            <span class="domain-tag health">Cardiology Risk Modeling</span>
+          </div>
+
+          <ul class="bullet-list">
+            <li><strong>Critical Care EHR Preprocessing:</strong> Cleaned, structured, and engineered patient-level clinical features from intensive care electronic health records in the <strong>MIMIC-III</strong> critical care database.</li>
+            <li><strong>Interpretable Probabilistic Risk Modeling:</strong> Designed a prototype <strong>Bayesian Network</strong> graphical model capturing conditional dependencies among physiological and clinical ICU variables to support early prediction of cardiorespiratory arrest events in collaboration with Pediatric Cardiology clinicians.</li>
+          </ul>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- PUBLICATIONS -->
+    <section class="cv-section" id="publications">
+      <div class="section-heading">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
+        <h2>Publications</h2>
+        <span class="section-sub">Peer-Reviewed Journal Articles</span>
+      </div>
+
+      <article class="card">
+        <div class="pub-journal">Scientific Reports (Nature Portfolio) &nbsp;·&nbsp; Published 26 November 2026</div>
+        <h3 class="card-title">
+          Beyond known resistance mutations: machine learning identified potential codons linked to HIV-1B integrase resistance
+        </h3>
+        <p class="pub-authors">
+          Maria Leonor Frazão, Manuel Almeida, Beatriz Valadas, Mafalda Miranda, Inês Alves, Marta Pingarilho, Rosário O. Martins, Sofia Seabra, Maria Luisa Lobo, Joicymara Xavier, Taffarel Brant-Ribeiro, Marta Giovanetti, August Guang, Rami Kantor, Ana B. Abecasis, Cruz S. Sebastião &amp; Victor Pimentel
+        </p>
+
+        <div class="project-links">
+          <a class="btn btn-primary btn-sm" href="https://doi.org/10.1038/s41598-026-80210-z" target="_blank" rel="noopener">
+            Read Article (DOI: 10.1038/s41598-026-80210-z) ↗
+          </a>
+          <button class="btn btn-outline btn-sm" type="button" id="copyCitationBtn">Copy Citation</button>
+          <button class="btn btn-outline btn-sm" type="button" id="copyBibtexBtn">Copy BibTeX</button>
+        </div>
+      </article>
+    </section>
+
+    <!-- INTERACTIVE TECHNICAL SKILLS EXPLORER -->
+    <section class="cv-section" id="skills">
+      <div class="section-heading">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+        <h2>Technical Skills</h2>
+        <span class="section-sub">Search or filter across Omics, ML &amp; Data Engineering</span>
+      </div>
+
+      <div class="skills-toolbar">
+        <input type="search" id="skillSearch" class="skill-search" placeholder="Search skills, packages, or methods (e.g. Nextflow, DESeq2, PyTorch)..." aria-label="Search technical skills">
+        <div class="lens-pills" id="skillCatPills">
+          <button class="lens-pill active" type="button" data-cat="all">All Categories</button>
+          <button class="lens-pill" type="button" data-cat="bio">Bioinformatics</button>
+          <button class="lens-pill" type="button" data-cat="r">R &amp; Bioconductor</button>
+          <button class="lens-pill" type="button" data-cat="py">Python &amp; ML</button>
+          <button class="lens-pill" type="button" data-cat="eng">Pipelines, HPC &amp; DBs</button>
+        </div>
+      </div>
+
+      <div class="skills-matrix">
+        <!-- Card 1 -->
+        <div class="skill-group" data-group="bio">
+          <div class="skill-group-title">Bioinformatics &amp; Sequence Analysis</div>
+          <div class="skill-sublabel">Core Domains</div>
+          <div class="chip-wrap">
+            <span class="skill-chip">RNA-seq</span>
+            <span class="skill-chip">Variant Calling</span>
+            <span class="skill-chip">Phylogenetics</span>
+            <span class="skill-chip">Gene Regulatory Networks</span>
+            <span class="skill-chip">Motif Analysis</span>
+            <span class="skill-chip">Pathway Enrichment (GO, KEGG)</span>
+          </div>
+          <div class="skill-sublabel">Tools &amp; Suites</div>
+          <div class="chip-wrap">
+            <span class="skill-chip">STAR</span>
+            <span class="skill-chip">kallisto</span>
+            <span class="skill-chip">SAMtools</span>
+            <span class="skill-chip">BCFtools</span>
+            <span class="skill-chip">fastp</span>
+            <span class="skill-chip">MultiQC</span>
+            <span class="skill-chip">MAFFT</span>
+            <span class="skill-chip">MEME Suite</span>
+            <span class="skill-chip">Seidr</span>
+            <span class="skill-chip">sra-tools</span>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="skill-group" data-group="r">
+          <div class="skill-group-title">R, Bioconductor &amp; Statistical Modeling</div>
+          <div class="skill-sublabel">Bioconductor</div>
+          <div class="chip-wrap">
+            <span class="skill-chip">DESeq2</span>
+            <span class="skill-chip">edgeR</span>
+            <span class="skill-chip">limma</span>
+            <span class="skill-chip">tximport</span>
+            <span class="skill-chip">GenomicRanges</span>
+            <span class="skill-chip">SummarizedExperiment</span>
+            <span class="skill-chip">ComplexHeatmap</span>
+            <span class="skill-chip">EGAD</span>
+          </div>
+          <div class="skill-sublabel">Biostatistics &amp; Data</div>
+          <div class="chip-wrap">
+            <span class="skill-chip">tidyverse</span>
+            <span class="skill-chip">survival</span>
+            <span class="skill-chip">lme4</span>
+            <span class="skill-chip">igraph</span>
+            <span class="skill-chip">Hypothesis Testing &amp; FDR</span>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="skill-group" data-group="py">
+          <div class="skill-group-title">Python, Machine Learning &amp; Clinical Data</div>
+          <div class="skill-sublabel">Scientific &amp; ML Libraries</div>
+          <div class="chip-wrap">
+            <span class="skill-chip">NumPy</span>
+            <span class="skill-chip">pandas</span>
+            <span class="skill-chip">SciPy</span>
+            <span class="skill-chip">scikit-learn</span>
+            <span class="skill-chip">PyTorch</span>
+            <span class="skill-chip">Biopython</span>
+            <span class="skill-chip">AnnData</span>
+            <span class="skill-chip">NetworkX</span>
+            <span class="skill-chip">Plotly</span>
+            <span class="skill-chip">Seaborn</span>
+          </div>
+          <div class="skill-sublabel">Modeling &amp; Health Analytics</div>
+          <div class="chip-wrap">
+            <span class="skill-chip">Supervised ML</span>
+            <span class="skill-chip">Hidden Markov Models</span>
+            <span class="skill-chip">Bayesian Networks</span>
+            <span class="skill-chip">Clinical EHR (MIMIC-III)</span>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="skill-group" data-group="eng">
+          <div class="skill-group-title">Workflows, HPC &amp; Data Engineering</div>
+          <div class="skill-sublabel">Pipelines &amp; Infrastructure</div>
+          <div class="chip-wrap">
+            <span class="skill-chip">Nextflow</span>
+            <span class="skill-chip">Snakemake</span>
+            <span class="skill-chip">Docker</span>
+            <span class="skill-chip">Conda</span>
+            <span class="skill-chip">Slurm (HPC)</span>
+            <span class="skill-chip">Linux / Bash CLI</span>
+            <span class="skill-chip">Git</span>
+          </div>
+          <div class="skill-sublabel">Databases &amp; Web Platforms</div>
+          <div class="chip-wrap">
+            <span class="skill-chip">PostgreSQL</span>
+            <span class="skill-chip">MySQL</span>
+            <span class="skill-chip">Neo4j</span>
+            <span class="skill-chip">Node.js</span>
+            <span class="skill-chip">Flask</span>
+            <span class="skill-chip">D3.js</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LANGUAGES -->
+    <section class="cv-section" id="languages">
+      <div class="section-heading">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+        <h2>Languages</h2>
+      </div>
+
+      <div class="lang-grid">
+        <div class="card lang-card">
+          <span class="lang-name">Portuguese</span>
+          <span class="lang-level">Native</span>
+        </div>
+        <div class="card lang-card">
+          <span class="lang-name">English</span>
+          <span class="lang-level">Proficient (C1)</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div>
+        <strong>Manuel Paiva de Almeida</strong> &nbsp;·&nbsp; Lisbon, Portugal &nbsp;·&nbsp;
+        <a href="mailto:manuel.p.almeida13@gmail.com">manuel.p.almeida13@gmail.com</a>
+      </div>
+      <div>
+        Background network artwork generated from Rice2Net <em>Oryza sativa</em> global co-expression topology.
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- Fullscreen Figure Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Enlarged research figure">
+    <div class="lightbox-inner">
+      <div class="lightbox-bar">
+        <span id="lightboxCaption">Research Figure</span>
+        <button class="lightbox-close" type="button" id="lightboxClose">Close (Esc) ✕</button>
+      </div>
+      <div class="lightbox-body">
+        <img id="lightboxImg" src="" alt="">
+      </div>
+    </div>
+  </div>
+
+  <!-- Copy Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite">Copied to clipboard</div>
+
+  <script src="app.js"></script>
+</body>
+</html>
