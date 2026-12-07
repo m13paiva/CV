@@ -375,10 +375,27 @@
             <span class="domain-tag health">Cardiology Risk Modeling</span>
           </div>
 
-          <ul class="bullet-list">
-            <li><strong>Critical Care EHR Preprocessing:</strong> Cleaned, structured, and engineered patient-level clinical features from intensive care electronic health records in the <strong>MIMIC-III</strong> critical care database.</li>
-            <li><strong>Interpretable Probabilistic Risk Modeling:</strong> Designed a prototype <strong>Bayesian Network</strong> graphical model capturing conditional dependencies among physiological and clinical ICU variables to support early prediction of cardiorespiratory arrest events in collaboration with Pediatric Cardiology clinicians.</li>
-          </ul>
+          <div class="exp-split">
+            <div class="exp-details">
+              <ul class="bullet-list">
+                <li><strong>Critical Care EHR Preprocessing:</strong> Cleaned, structured, and engineered patient-level clinical features from intensive care electronic health records in the <strong>MIMIC-III</strong> critical care database (demographics, physiological vitals, ICU length of stay, and clinical outcomes).</li>
+                <li><strong>Interpretable Probabilistic Risk Modeling:</strong> Learned a prototype <strong>Bayesian Network</strong> DAG structure (10 clinical variables, 41 directed dependencies) capturing conditional relationships among ICU vitals and demographics to support early prediction of cardiorespiratory arrest in collaboration with Pediatric Cardiology clinicians.</li>
+              </ul>
+            </div>
+
+            <div class="figure-panel" data-gallery="santamarta">
+              <div class="figure-tabs" role="tablist">
+                <button class="fig-tab active" type="button" data-img="assets/figures/icu_bayesian_network.webp" data-caption="Learned MIMIC-III ICU Bayesian Network DAG (10 variables, 41 directed edges) ordered topologically from root demographics and physiological vitals to clinical outcomes.">Learned Bayesian Network (DAG)</button>
+              </div>
+              <div class="figure-stage">
+                <img src="assets/figures/icu_bayesian_network.webp" alt="Learned ICU Bayesian Network DAG structure from MIMIC-III data" class="zoomable-img">
+              </div>
+              <div class="figure-caption">
+                <span class="caption-text">Learned MIMIC-III ICU Bayesian Network DAG (10 variables, 41 directed edges) ordered topologically from root demographics and vitals to clinical outcomes.</span>
+                <button class="zoom-hint" type="button">Zoom ⤢</button>
+              </div>
+            </div>
+          </div>
         </article>
 
       </div>
